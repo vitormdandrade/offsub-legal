@@ -72,7 +72,7 @@ If this policy materially changes, I will update the "Last updated" date at the 
 
 Offsub is a solo independent project.
 
-- Developer: Vitor Andrade
-- Email: vitormachadodeandrade@gmail.com
+- Developer: Consistency Labs
+- Email: contato@consistencylabs.dev
 
 For data-subject requests under GDPR, LGPD, CCPA, or any other law, email me at the address above with a description of your request. I aim to respond within 30 days.

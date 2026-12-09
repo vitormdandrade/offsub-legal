@@ -59,4 +59,4 @@ These terms are governed by the laws of Brazil, without regard to its conflict-o
 
 ## 11. Contact
 
-Vitor Andrade — vitormachadodeandrade@gmail.com
+Equipe SubWatch, contato@consistencylabs.dev
